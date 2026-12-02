@@ -2,7 +2,11 @@
 
 A native macOS menu bar app that encourages healthy Roblox habits: 20 minutes of foreground gameplay, a one-minute warning, then a 10-minute break. Durations are configurable. Requires macOS 14 or later; works offline.
 
+**Download and install without building:** Visit the [v1.0.0 release page](https://github.com/neikusc/PlayBreak/releases/tag/v1.0.0) and download the packaged app from **Assets**. Unzip it, drag **PlayBreak.app** into **Applications**, and launch it. Choose the app archive rather than GitHub's automatically generated **Source code** downloads. No Xcode, cloning, or rebuilding is needed. See [Installing on another Mac](#installing-on-another-mac) for installation and Gatekeeper notes.
+
 ## Quick install from GitHub (build on your Mac)
+
+Prefer to build it yourself? Follow these steps instead of downloading the packaged release.
 
 Install full **Xcode** and open it once to finish setup. This project was verified with Xcode 26.6. No paid Apple Developer account is needed for a local build.
 
@@ -66,7 +70,7 @@ The generated app is **ad-hoc signed and not notarized**. For normal Gatekeeper 
 
 ## Installing on another Mac
 
-1. Transfer **PlayBreak.zip** and unzip it using Archive Utility.
+1. Download the packaged app ZIP from the [v1.0.0 release page](https://github.com/neikusc/PlayBreak/releases/tag/v1.0.0), or transfer a **PlayBreak.zip** you built yourself. Unzip it using Archive Utility.
 2. Drag **PlayBreak.app** into **Applications** and double-click it.
 3. Look for its menu bar icon, open **Parent settings**, configure a PIN if desired, and enable launch at login.
 
